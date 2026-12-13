@@ -21,3 +21,12 @@ h1{font-size:28px;line-height:1.15;margin:14px 0 6px}
 .langbox label{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--mut);margin-bottom:8px}
 .langbox select{width:100%;padding:12px;background:#070913;color:var(--ink);border:1px solid var(--line);border-radius:8px;font-size:15px}
 .foot{color:var(--mut);font-size:11px;text-align:center;margin-top:34px;word-break:break-all}
+.adslot{margin:18px 0;padding:14px;border:1.5px dashed #2a3550;border-radius:14px;background:#0b1120;text-align:center}
+.adslot .adl{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:8px}
+.adslot a{display:inline-block;background:linear-gradient(135deg,var(--gold),var(--green));color:#061009;font-weight:900;font-size:17px;padding:14px 26px;border-radius:12px;text-decoration:none;letter-spacing:.01em}
+.adslot p{margin:8px 0 0;color:var(--mut);font-size:12px}
+.adstrip{position:sticky;bottom:44px;z-index:4;background:#0b1120;border-top:1px solid var(--line);padding:8px 12px;text-align:center}
+.adstrip a{color:var(--gold);font-weight:800;text-decoration:none;font-size:14px}
+.adgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.adgrid .adslot{margin:0}
+@media(max-width:560px){.adgrid{grid-template-columns:1fr}}
